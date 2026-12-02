@@ -137,9 +137,9 @@ Side Meeting Materials:
 
 # Do We Need a Dedicated Mailing List for ICON?
 
-Yes, A Dedicated Mailing List is required for "Agent Observability, Intervention and Control"
+Yes, A Dedicated Mailing List has been created for "Agent Observability, Intervention and Control"
 
-The current discussion is on the AINETOPS mailing list <ainetops@ietf.org>
+The current discussion is on the ICON mailing list <icon@ietf.org>
 
 # What is Human oversight/ Human on the Loop?
 
