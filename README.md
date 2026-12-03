@@ -222,7 +222,7 @@ Policies are written in a programming language, such as Rego or Cedar. Cedar and
 
 # How Agent Execution Trajectory and Memory are related to ICON Observability Component?
 
-An agent's execution trajectory is the raw, step-by-step log of what happened during a single task, while memory is the accumulated knowledge extracted from those trajectories to guide future tasks.
+An agent's execution trajectory is the raw, step-by-step log of what happened during a single task, while the agent memory is the accumulated knowledge extracted from those trajectories to guide future tasks.
 
 * Trajectories drive Observability & Intervention: Operators inspect real-time execution trajectories to track agent reasoning, detect loops or policy drift, and trigger runtime circuit breakers before a bad tool call hits a live router (e.g.,executes an unintended, invalid, or dangerous configuration change directly on live network device).
 
