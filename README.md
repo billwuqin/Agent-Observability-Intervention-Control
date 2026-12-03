@@ -220,6 +220,14 @@ Policies are written in a programming language, such as Rego or Cedar. Cedar and
 
 * Observability & Accountability Trails: ICON requires logging execution trajectories and decision logic. Both OPA (via Decision Logs) and Cedar produce structured evaluation traces showing exactly which policy rule allowed, denied, or triggered a human escalation.
 
+# How Agent Execution Trajectory and Memory are related to ICON Observability Component?
+
+An agent's execution trajectory is the raw, step-by-step log of what happened during a single task, while memory is the accumulated knowledge extracted from those trajectories to guide future tasks.
+
+* Trajectories drive Observability & Intervention: Operators inspect real-time execution trajectories to track agent reasoning, detect loops or policy drift, and trigger runtime circuit breakers before a bad tool call hits a live router (e.g.,executes an unintended, invalid, or dangerous configuration change directly on live network device).
+
+* Memory Governance prevents Error Propagation: If an agent hallucinates or takes a suboptimal path during a trajectory, distilling that flawed run into long-term memory will poison future decisions. Governance requires validating or approving trajectories (e.g., via human-on-the-loop or a Network Digital Twin) before they are committed to persistent operational memory.
+
 # What has been observed through ICON Observability Component?
 
 * Agent Behavior and Execution Paths:
