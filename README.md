@@ -208,7 +208,7 @@ whether the agent was uncertain when it acted.
 
 # How Cedar and Rego are related to ICON Policy Control Component?
 
-policies are written in a programming language, such as Rego or Cedar. Cedar and OPA act as concrete Policy Decision Points (PDPs) that fulfill the runtime control, guardrail, and authorization requirements defined in the IETF ICON architecture. ICON architecture doesn't mandate a specific policy language.
+Policies are written in a programming language, such as Rego or Cedar. Cedar and OPA act as concrete Policy Decision Points (PDPs) that fulfill the runtime control, guardrail, and authorization requirements defined in the IETF ICON architecture. ICON architecture doesn't mandate a specific policy language.
 
 * Agent Enforcement Plane (Policy Enforcement & Decision): ICON separates agent supervision into an Agent Supervisory Plane and an Agent Enforcement Plane. Before an autonomous agent executes a tool call , an agent gateway intercepts the action and queries a policy engine (Cedar or OPA) to evaluate whether the action is permitted.
 
@@ -222,20 +222,20 @@ policies are written in a programming language, such as Rego or Cedar. Cedar and
 
 # What has been observed through ICON Observability Component?
 
- * Agent Behavior and Execution Paths:
+* Agent Behavior and Execution Paths:
 
-   Supervision systems track the patterns of reasoning, decision-making, and actions an autonomous agent takes to achieve a goal, ensuring it
-   stays within operational boundaries.
- 
- * Trajectory Records:
+Supervision systems track the patterns of reasoning, decision-making, and actions an autonomous agent takes to achieve a goal, ensuring it
+stays within operational boundaries.
 
-   The system captures audit logs and trace information covering the agent's entire reasoning sequence, tool executions, knowledge retrieval,
-    and multi-agent collaborations.
+* Trajectory Records:
 
- * Performance and Behavioral Drift:
+The system captures audit logs and trace information covering the agent's entire reasoning sequence, tool executions, knowledge retrieval,
+and multi-agent collaborations.
 
-   Monitoring evaluates agents in production environments to detect operational anomalies, performance degradation, or deviations from expected
-   behavior over time.
+* Performance and Behavioral Drift:
+
+Monitoring evaluates agents in production environments to detect operational anomalies, performance degradation, or deviations from expected
+behavior over time.
 
 # What needs to be Controlled by ICON Controlled Component?
 
