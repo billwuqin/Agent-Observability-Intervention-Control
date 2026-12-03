@@ -191,7 +191,7 @@ necessary whereas Human-in-the-Loop (HITL) requires explicit human approval befo
  * Distributed Concurrency & Resource Locking:
    The Enforcement Plane prevents multiple autonomous agents from executing conflicting changes on the same shared resource simultaneously.
 
-# Traditional network OAM vs ICON Observability
+# Traditional Network OAM vs ICON Observability
 
 Just as OAM was created to give human operators visibility into black-box packet forwarding, ICON Observability was created to give human
 supervisors visibility into non-deterministic AI agents.
