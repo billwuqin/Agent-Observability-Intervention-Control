@@ -135,7 +135,7 @@ Side Meeting Materials:
   * https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/presentation
 
 
-# Do We Need a Dedicated Mailing List for ICON?
+# Do We have a Dedicated Mailing List for ICON?
 
 Yes, A Dedicated Mailing List has been created for "Agent Observability, Intervention and Control"
 
