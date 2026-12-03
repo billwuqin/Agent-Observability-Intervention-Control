@@ -191,6 +191,21 @@ necessary whereas Human-in-the-Loop (HITL) requires explicit human approval befo
  * Distributed Concurrency & Resource Locking:
    The Enforcement Plane prevents multiple autonomous agents from executing conflicting changes on the same shared resource simultaneously.
 
+# Traditional network OAM vs ICON Observability
+
+Just as OAM was created to give human operators visibility into black-box packet forwarding, ICON Observability was created to give human
+supervisors visibility into non-deterministic AI agents.
+
+OAM can tell you a BGP session dropped or latency spiked after an agent ran a tool, but it cannot explain why the agent chose that tool or
+whether the agent was uncertain when it acted.
+
+| Dimension | Traditional Network OAM  | ICON Observability | 
+|---|---|---|
+|Target Subject|Network data/control planes (routers, links, flows, packets)|Autonomous agents (LLMs, reasoning loops, tool invocations, multi-agent pipelines)|
+|Telemetry|Packet loss, transit delay, jitter, hop-by-hop path traces, interface counters|Execution trajectories, decision logic, tool call logs, capability/confidence scores, policy adherence|
+|Key Mechanism|IOAM headers, active/passive probes, SNMP/NETCONF/YANG telemetry|Extended OpenTelemetry (OTel) traces/metrics, audit logs, and decision records (like MARC-Core)|
+|Primary Goal|Detect network faults, verify forwarding paths, and maintain data-plane resilience|Detect agent hallucinations/drift, establish accountability, and trigger safe intervention or rollback|
+
 # What has been observed through ICON Observability Component?
 
  * Agent Behavior and Execution Paths:
@@ -248,4 +263,3 @@ and external tool servers or MCP server and provide the folowing capabilties:
 - [A2H (agent to human) protocol](https://github.com/twilio-labs/Agent2Human): Agent to Human communication protocol for multi-channel approvals
 - [Agent Control](https://github.com/agentcontrol/agent-control):Enforce runtime guardrails through a centralized control layer; Evaluates inputs and outputs against configurable rules to block prompt injections, PII leakage, and other risks without changing your agent’s code
 - [Agent Control for 4K streaming session handover](https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/ietf-icon-agent-handover): Showcase policy-driven observability, automated refusal of unsafe actions, and Test human-in-the-loop rollback and recovery controls
-]
