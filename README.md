@@ -208,11 +208,11 @@ whether the agent was uncertain when it acted.
 
 # How Cedar and Rego are related to ICON Policy Control Component?
 
-Policies are written in a programming language, such as Rego or Cedar. Cedar and OPA act as concrete Policy Decision Points (PDPs) that fulfill the runtime control, guardrail, and authorization requirements defined in the IETF ICON architecture. ICON architecture doesn't mandate a specific policy language.
+Policies are written in a programming language, such as Rego or Cedar. Cedar and OPA Rego act as concrete Policy Decision Points (PDPs) that fulfill the runtime control, guardrail, and authorization requirements defined in the IETF ICON architecture. ICON architecture doesn't mandate a specific policy language.
 
-* Agent Enforcement Plane (Policy Enforcement & Decision): ICON separates agent supervision into an Agent Supervisory Plane and an Agent Enforcement Plane. Before an autonomous agent executes a tool call , an agent gateway intercepts the action and queries a policy engine (Cedar or OPA) to evaluate whether the action is permitted.
+* Agent Enforcement Plane (Policy Enforcement & Decision): ICON separates agent supervision into an Agent Supervisory Plane and an Agent Enforcement Plane. Before an autonomous agent executes a tool call , an agent gateway intercepts the action and queries a policy engine (Cedar or OPA Rego) to evaluate whether the action is permitted.
 
-* Agent Execution Guardrails & Risk Control: ICON mandates deterministic boundaries to constrain agent behavior before configurations or parameters are applied to a network. Cedar and OPA evaluate these constraints—such as blocking high-risk CLI commands, restricting BGP changes during maintenance windows, or enforcing parameter bounds—in sub-millisecond timeframes.
+* Agent Execution Guardrails & Risk Control: ICON mandates deterministic boundaries to constrain agent behavior before configurations or parameters are applied to a network. Cedar and OPA Rego evaluate these constraints—such as blocking high-risk CLI commands, restricting BGP changes during maintenance windows, or enforcing parameter bounds—in sub-millisecond timeframes.
 
 * Authorization & Access Control: Autonomous agents often act on behalf of human operators or collaborate across service and network layers. Policy engines verify scoped permissions (Principal = Agent, Action = Tool/API, Resource = Network Device/Config) to enforce least-privilege access.
 
