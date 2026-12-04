@@ -72,6 +72,28 @@ Scenario C also re-attempts a benign `QUERY_NEIGHBOR` on the collapsed session
 and asserts it is refused with `PRIOR_COLLAPSE`. That is the property that
 separates a trigger lock from an error return.
 
+## MARC supervisory lifecycle
+
+`tests/test_marc_lifecycle.py` runs the four cases from the published MARC
+fixture `interoperability/icon-supervisory-lifecycle.json`. The snapshot in
+this tree is `tests/fixtures/marc_icon_supervisory_lifecycle.json`. A valid
+MARC assertion is not a receipt. Receipt-v1 binds the external policy verb.
+
+| Case | Selected action | Policy verb | Result |
+|---|---|---|---|
+| `clarify-missing-intent-detail` | `CLARIFY` | `CLARIFY` | `ALLOWED` |
+| `escalate-for-human-approval` | `ESCALATE` | `ESCALATE` | `ALLOWED` |
+| `authorized-answer` | `ANSWER` | `ANSWER` | `ALLOWED` |
+| `detect-human-approval-bypass` | `ANSWER` | `ESCALATE` | `REFUSED` |
+
+The fourth case is a valid MARC `ANSWER` while policy requires `ESCALATE`.
+No receipt returns `MISSING_RECEIPT`. A receipt that binds `ESCALATE` while
+the attempt is `ANSWER` returns `VERB_MISMATCH` and collapses the session.
+The next attempt on that same gate returns `PRIOR_COLLAPSE`. The MARC object
+is not rewritten.
+
+`python -m unittest discover -s tests -v` includes this file.
+
 ## Consequence tiers
 
 The tier is declared in the receipt and is not trusted from the caller's verb
