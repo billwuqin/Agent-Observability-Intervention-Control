@@ -206,6 +206,25 @@ whether the agent was uncertain when it acted.
 |Key Mechanism|IOAM headers, active/passive probes, SNMP/NETCONF/YANG telemetry|Extended OpenTelemetry (OTel) traces/metrics, audit logs, and decision records (like MARC-Core)|
 |Primary Goal|Detect network faults, verify forwarding paths, and maintain data-plane resilience|Detect agent hallucinations/drift, establish accountability, and trigger safe intervention or rollback|
 
+# Inference Serving Telemetry vs ICON Observability
+
+Agent observability monitors the the autonomous agent making decisions, while inference-serving telemetry monitors the workload (the production AI models and infrastructure being managed or called).
+Separating agent observability related metrics (how healthy the agent is) from inference serving telemetry (how healthy the managed AI data center is) allows supervisors to distinguish an unhealthy agent from a degraded network/compute environment.
+
+|Dimension|Inference Serving Telemetry|ICON Observability|
+|---|---|---|
+|Target Subject|The model-serving infrastructure (vLLM, Triton, GPU clusters, AI fabric)|The autonomous agent itself (reasoning loops, planning steps, tool execution)|
+|Core Purpose|Detect cluster congestion, KV-cache exhaustion, GPU bottlenecks, and degraded user SLA|Detect agent hallucinations, reasoning stalls, token-burn loops, and slow remediation decisions|
+|Meaning of TTFT / TPOT|How fast the managed production model responds to end-user inference requests|How fast the agent's own LLM brain generates its next thought or tool call|
+|Key Unique Metrics|KV-cache hit/eviction rate, batch size, request queue depth, NVLink/RoCEv2 packet drops|Tool call latency, step-to-step trajectory duration, retry/rollback rate, reasoning token cost|
+
+Suppose a network incident occurs at t = 0s:
+1. The agent receives an alert and 20,000 tokens of router logs.
+2. Agent TTFT = 1.8s: The agent takes 1.8 seconds to process the logs and start generating its response.
+3. Agent TPOT = 30ms (for 200 tokens): The agent takes 200 × 30ms = 6.0s to finish writing its reasoning and tool-call arguments (drain_node(node_42)).
+4. Total Agent Reasoning Latency = 7.8s before the tool is even invoked.
+Here, TTFT and TPOT directly measure how fast the agent thinks, independent of whatever system the agent is managing.
+
 # How Cedar and Rego are related to ICON Policy Control Component?
 
 Policies are written in a programming language, such as Rego or Cedar. Cedar and OPA Rego act as concrete Policy Decision Points (PDPs) that fulfill the runtime control, guardrail, and authorization requirements defined in the IETF ICON architecture. ICON architecture doesn't mandate a specific policy language.
