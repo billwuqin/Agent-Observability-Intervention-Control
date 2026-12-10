@@ -217,6 +217,11 @@ Network Behavior Data describes how the network is performing and reacting, whil
 |Measurement Method|Traditional IETF OPS Telemetry (YANG Push, gNMI, IPFIX, BMP, Syslog)|ICON Supervision & Observability Layer (agent telemetry, decision logs, intervention hooks)|
 |Observation Point|Operational & Forwarding State: Tracks real-time physical/logical state and post-change effects on live traffic|Cognitive & Control Lifecycle: Tracks intent formation before execution, authorization at execution, and verification after execution|
 
+Take BGP Flapping as an example, during an automated remediation workflow, both data streams occur simultaneously on different planes:
+1. Network Behavior Data (Trigger): Router A emits a BGP session down syslog, and IPFIX shows traffic blackholing on interface et-0/0/1.
+2. Agent Behavior Data (Cognition & Action): The agent ingests the syslog, forms a hypothesis ("interface flap due to optical degradation"), calls get-interface-optics, proposes a disable-interface RPC, receives a permit decision from NACM/PDP, and executes the RPC.
+3. Network Behavior Data (Outcome): Router A's interface state transitions to admin-down, IGP reconverges within 200 ms, and packet loss drops to zero.
+
 # Inference Serving Telemetry vs ICON Observability
 
 Agent observability monitors the the autonomous agent making decisions, while inference-serving telemetry monitors the workload (the production AI models and infrastructure being managed or called).
