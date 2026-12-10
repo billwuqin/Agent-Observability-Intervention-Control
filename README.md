@@ -206,6 +206,17 @@ whether the agent was uncertain when it acted.
 |Key Mechanism|IOAM headers, active/passive probes, SNMP/NETCONF/YANG telemetry|Extended OpenTelemetry (OTel) traces/metrics, audit logs, and decision records (like MARC-Core)|
 |Primary Goal|Detect network faults, verify forwarding paths, and maintain data-plane resilience|Detect agent hallucinations/drift, establish accountability, and trigger safe intervention or rollback|
 
+# Network Behavior Data vs Agent Behavior Data
+
+Network Behavior Data describes how the network is performing and reacting, while Agent Behavior Data describes how the AI agent is reasoning, interacting, and acting upon that network.
+
+| Dimension | Network Behavior Data | Agent Behavior Data |
+|---|---|---|
+|Primary Subject|The Network Infrastructure (routers, switches, links, protocols, and traffic flows)|The AI Agent (and its sub-agents, tools, and supervisory plane)|
+|Data Examples|Interface counters, packet loss, and latency;BGP/IGP routing table states and convergence events;Syslog alarms, SNMP traps, and flow records (IPFIX);Device CPU/memory utilization and YANG operational state|Reasoning steps & Chain-of-Thought trajectories;Tool/API/RPC call sequences and parameters;Authorization checks, scopes, and human escalations;Goal drift, retry loops, and token/resource consumption|
+|Measurement Method|Traditional IETF OPS Telemetry (YANG Push, gNMI, IPFIX, BMP, Syslog)|ICON Supervision & Observability Layer (agent telemetry, decision logs, intervention hooks)|
+|Observation Point|Operational & Forwarding State: Tracks real-time physical/logical state and post-change effects on live traffic|Cognitive & Control Lifecycle: Tracks intent formation before execution, authorization at execution, and verification after execution|
+
 # Inference Serving Telemetry vs ICON Observability
 
 Agent observability monitors the the autonomous agent making decisions, while inference-serving telemetry monitors the workload (the production AI models and infrastructure being managed or called).
