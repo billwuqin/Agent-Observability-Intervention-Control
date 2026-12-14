@@ -6,7 +6,7 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 
 ## Required Details
 - Status: WG forming
-- Responsible AD: Mahesh Jethanandani <mjethanandani@gmail.com>
+- Responsible AD: TBD
 - BOF proponents:
 
    - Qin Wu <billwu@huawei.com>
