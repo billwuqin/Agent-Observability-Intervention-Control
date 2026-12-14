@@ -2,7 +2,7 @@
 ## Description
 This is a placeholder in case the current charter discussions have not finalized.
 
-Autonomous software agents run complex, multi-step workflows across multi-vendor environments where static guardrails fail. Supervisors lack standardized interfaces to monitor execution state or dynamically pause, redirect, or terminate drifting agents. The ICON Working Group addresses these gaps by specifying interoperable protocol building blocks for agent trajectory records, continuous behavioral monitoring, and runtime control at network and service levels.
+Autonomous software agents run complex, multi-step workflows across multi-vendor environments where static guardrails fail. Supervisors lack standardized interfaces to monitor execution state or dynamically pause, redirect, or terminate drifting agents. The proposed Agent Observability, Intervention and Control effort addresses these gaps by specifying interoperable protocol building blocks for agent trajectory records, continuous behavioral monitoring, and runtime control at network and service levels.
 
 ## Required Details
 - Status: WG forming
