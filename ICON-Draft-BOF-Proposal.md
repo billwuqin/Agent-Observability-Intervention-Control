@@ -31,12 +31,15 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 - Any protocols or practices that already exist in this space:
 
   - AAIF Observability&Traceability Working Group
+
     - https:/github.com/aaif/wg-observability-and-traceability
 
   - Agent Control
-    - https://github.com/agentcontrol/agent-control
+
+     - https://github.com/agentcontrol/agent-control
 
   - A2H (agent to human) protocol
+  
     - https://github.com/twilio-labs/Agent2Human
 
 - Which (if any) modifications to existing protocols or practices are required:
