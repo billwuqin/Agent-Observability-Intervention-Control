@@ -90,6 +90,8 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
        - https://datatracker.ietf.org/doc/draft-wnd-opsawg-icon-ps/
    - Requirements:
        - https://datatracker.ietf.org/doc/draft-mcw-opsawg-icon-requirements/
+   - Gap Analysis:
+       - https://datatracker.ietf.org/doc/draft-wnd-opsawg-icon-ps/
    - Use Cases:
        - https://datatracker.ietf.org/doc/draft-king-icon-use-cases/
    - Solutions:
