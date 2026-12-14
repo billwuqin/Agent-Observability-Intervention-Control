@@ -1,4 +1,4 @@
-# Name: ICON
+# Name: ICON (Intervention, Control, and Observability for Networked Autonomous Agents)
 ## Description
 This is a placeholder in case the current charter discussions have not finalized.
 
