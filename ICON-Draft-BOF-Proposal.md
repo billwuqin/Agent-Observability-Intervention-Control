@@ -57,18 +57,21 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 
 - Open source projects (if any) implementing this work:
 
-In order to identify the interoperability gap and make IETF developed building blocks reusable and
-implmentablable so that the open source projects can adopt and deploy, several of the proponents
-have already been working on IETF Hackathon open source projects to implement ICON requirements.
-We have already had some ongoing information exchange and co-ordination with these Hakcathon projects
-on ICON mailing list in this space.
+  In order to identify the interoperability gap and make IETF developed building blocks reusable and
+  implmentablable so that the open source projects can adopt and deploy, several of the proponents
+  have already been working on IETF Hackathon open source projects to implement ICON requirements.
+  We have already had some ongoing information exchange and co-ordination with these Hakcathon projects
+  on ICON mailing list in this space:
 
   - AgentOps observability and failure diagnosis prototype: 
     - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/agentops
+
   - Agent Control and Enforcement Plane: 
     - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/control_plane
+
   - Agent Control for 4K streaming session handover: 
     - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/ietf-icon-agent-handover
+
   - Agent control and uncertainty metadata:
     - https://github.com/c4tzzz/MARC
 
