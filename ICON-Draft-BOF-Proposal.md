@@ -61,7 +61,7 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 - Open source projects (if any) implementing this work:
 
   In order to identify the interoperability gap and make IETF developed building blocks reusable and
-  implmentablable so that the open source projects can adopt and deploy, several of the proponents
+  implmentablable so that it is easy for the open source projects adopt and deploy, several of the proponents
   have already been working on IETF Hackathon open source projects to implement ICON requirements.
   We have already had some ongoing information exchange and co-ordination with these Hakcathon projects
   on ICON mailing list in this space:
