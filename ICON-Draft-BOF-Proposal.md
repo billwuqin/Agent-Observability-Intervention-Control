@@ -30,26 +30,38 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 
 - Any protocols or practices that already exist in this space:
 
-AAIF Observability&Traceability Working Group
-https:/github.com/aaif/wg-observability-and-traceability
+  - AAIF Observability&Traceability Working Group
+    - https:/github.com/aaif/wg-observability-and-traceability
 
-Agent Control
-https://github.com/agentcontrol/agent-control
+  - Agent Control
+    - https://github.com/agentcontrol/agent-control
 
-A2H (agent to human) protocol
-https://github.com/twilio-labs/Agent2Human
+  - A2H (agent to human) protocol
+    - https://github.com/twilio-labs/Agent2Human
 
 - Which (if any) modifications to existing protocols or practices are required:
 
-This effort is expected to specify interoperable data models and protocol mechanisms enabling continuous observation, on-demand policy enforcement, and runtime intervention for autonomous agents. The work will evaluate and reuse existing protocol mechanisms and GenAI/Agent semantic conventions where possible, defining profiles, extensions, or new protocol elements only where interoperability gaps are demonstrated.
+  This effort is expected to specify interoperable data models and protocol mechanisms enabling
+  continuous observation, on-demand policy enforcement, and runtime intervention for autonomous
+  agents. The work will evaluate and reuse existing protocol mechanisms and GenAI/Agent semantic
+  conventions where possible, defining profiles, extensions, or new protocol elements only where
+  interoperability gaps are demonstrated.
 
 - Which (if any) entirely new protocols or practices are required:
 
-This effort is expected to specify interoperable data models and protocol mechanisms enabling continuous observation, on-demand policy enforcement, and runtime intervention for autonomous agents. The work will evaluate and reuse existing protocol mechanisms and GenAI/Agent semantic conventions where possible, defining profiles, extensions, or new protocol elements only where interoperability gaps are demonstrated.
+  This effort is expected to specify interoperable data models and protocol mechanisms enabling
+  continuous observation, on-demand policy enforcement, and runtime intervention for autonomous
+  agents. The work will evaluate and reuse existing protocol mechanisms and GenAI/Agent semantic
+  conventions where possible, defining profiles, extensions, or new protocol elements only where
+  interoperability gaps are demonstrated.
 
 - Open source projects (if any) implementing this work:
 
-In order to identify the interoperability gap and make IETF developed building blocks reusable and implmentablable so that the open source projects can adopt and deploy, several of the proponents have already been working on IETF Hackathon open source projects to implement ICON requirements. We have already had some ongoing information exchange and co-ordination with these Hakcathon projects on ICON mailing list in this space.
+In order to identify the interoperability gap and make IETF developed building blocks reusable and
+implmentablable so that the open source projects can adopt and deploy, several of the proponents
+have already been working on IETF Hackathon open source projects to implement ICON requirements.
+We have already had some ongoing information exchange and co-ordination with these Hakcathon projects
+on ICON mailing list in this space.
 
   - AgentOps observability and failure diagnosis prototype: 
     - https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/Hackathon/IETF%20127/running%20code/agentops
