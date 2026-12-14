@@ -14,7 +14,7 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
    - Daniele Ceccarelli <dceccare@cisco.com>
    - Daniel King <d.king@lancaster.ac.uk>
    - Reza Rokui <rrokui@ciena.com>
-   - Swamynathan B <swamynathan.b.ietf@outlook.com>
+   - Swamynathan B <swaminathan.b@nokia.com>
    - Zhenqiang Li <lizhenqiang@chinamobile.com>
    - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
    - Cheng Zhou <zhouchengyjy@chinamobile.com>
