@@ -23,7 +23,7 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 - Length of session (1 or usually 2 hours): 2 hours
 - Conflicts (whole Areas and/or WGs)
 - Chair Conflicts: TBD
-- Technology Overlap: audit,ainetops,nmop, opsawg, bpm,oauth, wimse, scitt,agentproto, dawn
+- Technology Overlap: audit, nmop, opsawg, bpm, oauth, wimse, scitt, agentproto, dawn, ainetops
 - Key Participant Conflict: TBD
 
 ## Information for IAB/IESG
