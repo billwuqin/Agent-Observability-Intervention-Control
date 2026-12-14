@@ -14,10 +14,10 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
    - Daniele Ceccarelli <dceccare@cisco.com>
    - Daniel King <d.king@lancaster.ac.uk>
    - Reza Rokui <rrokui@ciena.com>
-   - Swamynathan B swamynathan.b.ietf@outlook.com
-   - Zhenqiang Li lizhenqiang@chinamobile.com
-   - Luis M. Contreras luismiguel.contrerasmurillo@telefonica.com
-   - Cheng Zhou zhouchengyjy@chinamobile.com
+   - Swamynathan B <swamynathan.b.ietf@outlook.com>
+   - Zhenqiang Li <lizhenqiang@chinamobile.com>
+   - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
+   - Cheng Zhou <zhouchengyjy@chinamobile.com>
 
 - Number of people expected to attend: 100
 - Length of session (1 or usually 2 hours): 2 hours
