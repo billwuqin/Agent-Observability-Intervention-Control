@@ -42,6 +42,9 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
   
     - https://github.com/twilio-labs/Agent2Human
 
+  - GSMA Open Telco Eval Suite (performance baselines)
+    - https://github.com/gsma-labs/evals?googsrc=ai-uk
+
 - Which (if any) modifications to existing protocols or practices are required:
 
   This effort is expected to specify interoperable data models and protocol mechanisms enabling
