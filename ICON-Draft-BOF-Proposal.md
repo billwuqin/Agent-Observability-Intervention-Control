@@ -1,8 +1,8 @@
 # Name: ICON (Intervention, Control, and Observability for Networked Autonomous Agents)
 ## Description
-This is a placeholder in case the current charter discussions have not finalized.
+Operators need to supervise autonomous agents across vendor and management boundaries. For example, if an agent is making a series of network changes and service starts to degrade, a supervisor needs to identify the execution, request a pause, and determine which actions are still in progress and which have already taken effect. These steps require shared information about execution state, operational constraints, and intervention outcomes.
 
-Autonomous software agents run complex, multi-step workflows across multi-vendor environments where static guardrails fail. Supervisors lack standardized interfaces to monitor execution state or dynamically pause, redirect, or terminate drifting agents. The Agent Observability, Intervention and Control effort addresses these gaps by specifying interoperable protocol building blocks for agent trajectory records, continuous behavioral monitoring, and runtime control at network and service levels.
+The BoF will assess whether to form an Operations and Management (OPS) working group to specify interoperable agent observability, policy control, and runtime intervention. The proposed charter covers an architecture, an observability data model, control and intervention mechanisms, and operational and security guidance. We will identify initial use cases and apply the resulting mechanisms where the supervisory needs arise.
 
 ## Required Details
 - Status: WG forming
@@ -47,19 +47,23 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 
 - Which (if any) modifications to existing protocols or practices are required:
 
-  This effort is expected to specify interoperable data models and protocol mechanisms enabling
-  continuous observation, on-demand policy enforcement, and runtime intervention for autonomous
-  agents. The work will evaluate and reuse existing protocol mechanisms, such as OpenTelemetry,
-  GenAI/Agent semantic conventions, and policy management, where possible, defining profiles,
-  extensions, or new protocols only where interoperability gaps are demonstrated.
+  ICON will assess which execution events and state can already be represented, and where common
+  conventions or extensions are needed for runtime supervision. The work will reuse existing IETF
+  authentication and authorisation mechanisms for supervisory access and existing network management
+  mechanisms for observing network state and applying or reversing configuration changes. 
+
+  Where required, ICON will define profiles, extensions, or new protocols only where interoperability
+  gaps are demonstrated.
 
 - Which (if any) entirely new protocols or practices are required:
 
-  New protocol elements or practices will be introduced only where specific gaps are demonstrated,
-  particularly regarding active and runtime intervention and control of autonomous agents, which
-  current passive observability tools do not natively support. The definition of an Agent Control
-  and Runtime Intervention Protocol can be considered to provide a trustworthy and reliable interface
-  for agent systems operating in network management or critical infrastructure.
+  The gap to validate is whether an authorised supervisor can identify an agent execution, apply or
+  update an operational constraint, request an intervention, and determine the outcome across
+  independently developed implementations. T
+
+  This work will first agree the required semantics, including how to distinguish receipt of an intervention
+  request from confirmation that it took effect. ICON will define profiles, extensions, or new protocol
+  elements where the gap analysis demonstrates a need.
 
 - Open source projects (if any) implementing this work:
 
@@ -85,6 +89,14 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 ## Agenda
 - TBD: Items, Internet-Drafts, speakers, timing
 - Or a URL
+
+* n min BoF objective and proposed decision
+* nn min Operator use case, problem statement, and interoperability gaps
+* nn min Hackathon findings and what existing mechanisms provide
+* nn min Proposed charter, deliverables, and boundaries with related work
+* nn min Consensus questions and participant commitments
+
+
 ## Links to the mailing list, draft charter if any (for WG-forming BoF), relevant Internet-Drafts, etc.
 - Mailing List: https://mailarchive.ietf.org/arch/browse/icon/
 - Draft charter: https://github.com/billwuqin/Agent-Observability-Intervention-Control/blob/main/ICON-Draft-Charter-Proposal.md
