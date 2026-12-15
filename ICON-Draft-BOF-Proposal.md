@@ -32,7 +32,7 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 
   - AAIF Observability&Traceability Working Group
 
-    - https:/github.com/aaif/wg-observability-and-traceability
+    - https://github.com/aaif/wg-observability-and-traceability
 
   - Agent Control
 
@@ -49,22 +49,22 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
 
   This effort is expected to specify interoperable data models and protocol mechanisms enabling
   continuous observation, on-demand policy enforcement, and runtime intervention for autonomous
-  agents. The work will evaluate and reuse existing protocol mechanisms and GenAI/Agent semantic
-  conventions where possible, defining profiles, extensions, or new protocol elements only where
-  interoperability gaps are demonstrated.
+  agents. The work will evaluate and reuse existing protocol mechanisms, such as OpenTelemetry,
+  GenAI/Agent semantic conventions, and policy management, where possible, defining profiles,
+  extensions, or new protocols only where interoperability gaps are demonstrated.
 
 - Which (if any) entirely new protocols or practices are required:
 
-  This effort is expected to specify interoperable data models and protocol mechanisms enabling
-  continuous observation, on-demand policy enforcement, and runtime intervention for autonomous
-  agents. The work will evaluate and reuse existing protocol mechanisms and GenAI/Agent semantic
-  conventions where possible, defining profiles, extensions, or new protocol elements only where
-  interoperability gaps are demonstrated.
+  New protocol elements or practices will be introduced only where specific gaps are demonstrated,
+  particularly regarding active and runtime intervention and control of autonomous agents, which
+  current passive observability tools do not natively support. The definition of an Agent Control
+  and Runtime Intervention Protocol can be considered to provide a trustworthy and reliable interface
+  for agent systems operating in network management or critical infrastructure.
 
 - Open source projects (if any) implementing this work:
 
   In order to identify the interoperability gap and make IETF developed building blocks reusable and
-  implmentablable so that it is easy for the open source projects adopt and deploy, several of the proponents
+  implementable so that it is easy for the open source projects adopt and deploy, several of the proponents
   have already been working on IETF Hackathon open source projects to implement ICON requirements.
   We have already had some ongoing information exchange and co-ordination with these Hakcathon projects
   on ICON mailing list in this space:
