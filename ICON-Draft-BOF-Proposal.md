@@ -59,7 +59,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
 
   The gap to validate is whether an authorised supervisor can identify an agent execution, apply or
   update an operational constraint, request an intervention, and determine the outcome across
-  independently developed implementations. T
+  independently developed implementations.
 
   This work will first agree the required semantics, including how to distinguish receipt of an intervention
   request from confirmation that it took effect. ICON will define profiles, extensions, or new protocol
