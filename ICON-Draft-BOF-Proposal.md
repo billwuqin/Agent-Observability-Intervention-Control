@@ -50,14 +50,13 @@ Autonomous software agents run complex, multi-step workflows across multi-vendor
   This effort is expected to specify interoperable data models and protocol mechanisms enabling
   continuous observation, on-demand policy enforcement, and runtime intervention for autonomous
   agents. The work will evaluate and reuse existing protocol mechanisms, such as OpenTelemetry,
-  GenAI/Agent semantic conventions, agent communication protocols, and policy engines,
-  where possible, defining profiles, extensions, or new protocol elements only where
-  interoperability gaps are demonstrated.
+  GenAI/Agent semantic conventions, and policy management, where possible, defining profiles,
+  extensions, or new protocols only where interoperability gaps are demonstrated.
 
 - Which (if any) entirely new protocols or practices are required:
 
   New protocol elements or practices will be introduced only where specific gaps are demonstrated,
-  particularly regarding active and synchronous runtime control of autonomous agents, which
+  particularly regarding active and runtime intervention and control of autonomous agents, which
   current passive observability tools do not natively support. The definition of an Agent Control
   and Runtime Intervention Protocol can be considered to provide a trustworthy and reliable interface
   for agent systems operating in network management or critical infrastructure.
