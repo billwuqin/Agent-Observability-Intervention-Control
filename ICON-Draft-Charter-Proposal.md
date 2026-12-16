@@ -71,6 +71,8 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 * BPM: On agent benchmarking performance metrics, measurable verification criteria, benchmarking methodologies for agent behavioral drift detection.
 
+* Agentic AI Foundation (AAIF) (Observability & Traceability WG): On consumption of application-level telemetry schemas, tracing across general AI agent platforms.
+
 ## Proposed Milestones
 
 * T + 4 months: Adopt Architecture document as a WG item.
