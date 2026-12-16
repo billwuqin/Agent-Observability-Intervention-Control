@@ -70,7 +70,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
   In order to identify the interoperability gap and make IETF developed building blocks reusable and
   implementable so that it is easy for the open source projects adopt and deploy, several of the proponents
   have already been working on IETF Hackathon open source projects to implement ICON requirements.
-  We have already had some ongoing information exchange and co-ordination with these Hakcathon projects
+  We have already had some ongoing information exchange and co-ordination with these Hackathon projects
   on ICON mailing list in this space:
 
   - AgentOps observability and failure diagnosis prototype: 
@@ -106,7 +106,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
    - Requirements:
        - https://datatracker.ietf.org/doc/draft-mcw-opsawg-icon-requirements/
    - Gap Analysis:
-       - https://datatracker.ietf.org/doc/draft-wnd-opsawg-icon-ps/
+       - https://datatracker.ietf.org/doc/draft-wnd-icon-gap-analysis/
    - Use Cases:
        - https://datatracker.ietf.org/doc/draft-king-icon-use-cases/
    - Solutions:
