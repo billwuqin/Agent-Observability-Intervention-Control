@@ -1,6 +1,6 @@
 # Name: ICON (Intervention, Control, and Observability for Networked Autonomous Agents)
 ## Description
-Operators need to supervise autonomous agents across vendor and management boundaries. For example, if an agent is making a series of network changes and service starts to degrade, a supervisor needs to identify the execution, request a pause, and determine which actions are still in progress and which have already taken effect. These steps require shared information about execution state, operational constraints, and intervention outcomes.
+Operators need to supervise autonomous agents across vendor and management boundaries. For example, if an agent is making a series of network changes and service starts to degrade, a supervisor needs to identify the execution, request a pause, and determine which actions are still in progress and which have already taken effect. These steps require shared information about execution state, operational constraints, and intervention outcomes. The intervention outcome should be observed independently of the supervised agent.
 
 The BoF will assess whether to form an Operations and Management (OPS) working group to specify interoperable agent observability, policy control, and runtime intervention. The proposed charter covers an architecture, an observability data model, control and intervention mechanisms, and operational and security guidance. We will identify initial use cases and apply the resulting mechanisms where the supervisory needs arise.
 
