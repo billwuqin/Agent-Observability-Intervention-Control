@@ -18,6 +18,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
    - Zhenqiang Li <lizhenqiang@chinamobile.com>
    - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
    - Cheng Zhou <zhouchengyjy@chinamobile.com>
+   - Hesham ElBakoury <helbakoury@gmail.com>
 
 - Number of people expected to attend: 100
 - Length of session (1 or usually 2 hours): 2 hours
