@@ -14,7 +14,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
    - Daniele Ceccarelli <dceccare@cisco.com>
    - Daniel King <d.king@lancaster.ac.uk>
    - Reza Rokui <rrokui@ciena.com>
-   - Swamynathan B <swaminathan.b@nokia.com>
+   - Swamynathan B <swamynathan.b@nokia.com>
    - Zhenqiang Li <lizhenqiang@chinamobile.com>
    - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
    - Cheng Zhou <zhouchengyjy@chinamobile.com>
