@@ -21,6 +21,8 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
    - Cheng Zhou <zhouchengyjy@chinamobile.com>
    - Hesham ElBakoury <helbakoury@gmail.com>
    - Justin D. Kintzele <jkintzele@jdieselny.com>
+   - Arashmid Akhavain <arashmid.akhavain@huawei.com>
+   - Hesham Moussa <hesham.moussa@huawei.com>
 
 - Number of people expected to attend: 100
 - Length of session (1 or usually 2 hours): 2 hours
