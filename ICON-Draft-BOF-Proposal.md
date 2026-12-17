@@ -9,7 +9,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
 - Responsible AD: TBD
 - BOF proponents:
 
-   - Qin Wu <billwu@huawei.com>
+   - Qin Wu <bill.wu@huawei.com>
    - Giuseppe Fioccola <giuseppe.fioccola@huawei.com>
    - Daniele Ceccarelli <dceccare@cisco.com>
    - Daniel King <d.king@lancaster.ac.uk>
@@ -19,6 +19,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
    - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
    - Cheng Zhou <zhouchengyjy@chinamobile.com>
    - Hesham ElBakoury <helbakoury@gmail.com>
+   - Justin D. Kintzele <jkintzele@jdieselny.com>
 
 - Number of people expected to attend: 100
 - Length of session (1 or usually 2 hours): 2 hours
@@ -91,7 +92,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
 - TBD: Items, Internet-Drafts, speakers, timing
 - Or a URL
 
-* n min BoF objective and proposed decision
+* nn min BoF objective and proposed decision
 * nn min Operator use case, problem statement, and interoperability gaps
 * nn min Hackathon findings and what existing mechanisms provide
 * nn min Proposed charter, deliverables, and boundaries with related work
