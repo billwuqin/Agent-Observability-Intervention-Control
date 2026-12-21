@@ -22,7 +22,7 @@ Specifically, the working group will address:
 
 2. Agent Observability Data Model: Defining the interoperable observability information required for agent supervision, including execution trajectories, operational state, runtime behavioural metrics, causal event chains, and anomaly indicators. The work will reuse or extend existing telemetry and tracing models, including OpenTelemetry and relevant IETF work, where appropriate, rather than duplicating existing mechanisms. This model ensures fine-grained attribution and traceability - linking specific infrastructure changes to the responsible agent instance, delegated scope, and triggering workflow step for real-time evaluation and post-incident debugging.
 
-3. Dynamic Agent Policy Control Mechanisms: Specifying interoperable mechanisms to communicate and enforce operational constraints during agent execution, including resource limits, permitted operational scope, approval requirements, and behavioural guardrails. These mechanisms will reuse existing IETF authentication and authorisation technologies and will not define new identity, authentication, or authorisation protocols.
+3. Dynamic Agent Policy Control Mechanisms: Specifying interoperable mechanisms to communicate, update, and enforce runtime operational constraints during agent execution, including resource limits, permitted operational scope, approval requirements, and behavioural guardrails. While these mechanisms will bind to and reuse existing IETF identity, authentication, and authorisation protocols (rather than defining new identity, authentication, or authorisation mechanisms), they focus specifically on runtime supervisory policy control and enforcement.
 
 4. Runtime Intervention Mechanisms: Specifying interoperable signalling mechanisms allowing authorised supervisors or human operators to pause, resume, constrain, redirect, or terminate agent execution, request checkpoints or recovery, and track intervention outcomes. Recovery mechanisms will distinguish restoration of agent execution state from compensating for previously executed operations, reusing existing management mechanisms wherever possible. Intervention signalling will accommodate asynchronous, bounded-latency operation rather than assuming synchronous real-time control, distinguishing request receipt from confirmation of whether and how an intervention took effect given the agent's current execution context.
 
@@ -71,6 +71,10 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 * OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
 
 * BPM: On agent benchmarking performance metrics, measurable verification criteria, benchmarking methodologies for agent behavioral drift detection.
+
+* Agentic AI Foundation (AAIF) (Observability & Traceability WG): On consumption of application-level telemetry schemas, tracing across general AI agent platforms.
+
+* GSMA Open Telco Initiative: On telco-specific operational evaluation benchmarks, realistic failure scenarios, and safe deployment testing for autonomous agents in network environments.
 
 ## Proposed Milestones
 
