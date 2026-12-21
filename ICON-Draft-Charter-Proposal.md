@@ -55,7 +55,7 @@ The working group will produce the following initial deliverables:
 
 3. Agent Control and Runtime Intervention Protocol (Standards Track): Specifies interoperable supervisory control and intervention semantics for communicating operational constraints, suspending or resuming agent execution, terminating activities, requesting checkpoints or recovery, and reporting intervention outcomes. The work will evaluate and reuse existing protocol mechanisms where possible, defining extensions or new protocol elements only where interoperability gaps are demonstrated.
 
-5. Operational and Security Considerations for Agent Oversight (Informational): Provides deployment guidance on human-on-the-loop escalation, handling partial/in-flight downstream tool executions during intervention, and securing supervisory control channels.
+4. Operational and Security Considerations for Agent Oversight (Informational): Provides deployment guidance on human-on-the-loop escalation, handling partial/in-flight downstream tool executions during intervention, and securing supervisory control channels.
 
 ## Coordination with Other Groups
 
@@ -70,6 +70,10 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 * OAuth, WIMSE, SCITT, & AUDIT proponents: On workload identity, delegated authorization scopes, transparency logs, and aligning runtime observability trajectories with post-hoc audit records.
 
 * BPM: On agent benchmarking performance metrics, measurable verification criteria, benchmarking methodologies for agent behavioral drift detection.
+
+* Agentic AI Foundation (AAIF) (Observability & Traceability WG): On consumption of application-level telemetry schemas, tracing across general AI agent platforms.
+
+* GSMA Open Telco Initiative: On telco-specific operational evaluation benchmarks, realistic failure scenarios, and safe deployment testing for autonomous agents in network environments.
 
 ## Proposed Milestones
 
