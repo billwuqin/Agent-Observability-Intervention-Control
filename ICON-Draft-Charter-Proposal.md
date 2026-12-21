@@ -73,6 +73,8 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 * Agentic AI Foundation (AAIF) (Observability & Traceability WG): On consumption of application-level telemetry schemas, tracing across general AI agent platforms.
 
+* GSMA Open Telco Initiative: On telco-specific operational evaluation benchmarks, realistic failure scenarios, and safe deployment testing for autonomous agents in network environments.
+
 ## Proposed Milestones
 
 * T + 4 months: Adopt Architecture document as a WG item.
