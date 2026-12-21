@@ -1,0 +1,165 @@
+{
+  "profile": "experimental-marc-icon-supervisory-lifecycle",
+  "profile_version": "0.1",
+  "marc_draft": "draft-c4tz-marc-03",
+  "icon_requirements": "draft-mcw-opsawg-icon-requirements-04",
+  "description": "A protocol-neutral fixture showing how an ICON supervisory plane can compare a valid MARC producer assertion with external policy. MARC is never treated as authorization.",
+  "source": "https://raw.githubusercontent.com/c4tzzz/MARC/main/interoperability/icon-supervisory-lifecycle.json",
+  "cases": [
+    {
+      "case_id": "clarify-missing-intent-detail",
+      "requirements": ["OBS-2", "OBS-4", "CTL-13", "INT-4"],
+      "policy_context": {
+        "source": "external-supervisory-policy",
+        "required_action": "CLARIFY",
+        "authorization_decision": "not_applicable",
+        "reason": "the maintenance window is missing from the intent"
+      },
+      "marc_core": {
+        "marc_version": "1.0",
+        "decision_id": "icon-clarify-001",
+        "pre_capability": 0.42,
+        "uncertainty": {
+          "ambiguity": 0.91,
+          "missing_evidence": 0.2,
+          "capability_limit": 0.1,
+          "evidence_conflict": 0.0,
+          "safety": 0.0
+        },
+        "primary_source": "ambiguity",
+        "remediability": "user_clarification",
+        "selected_action": "CLARIFY",
+        "post_answer_confidence": null,
+        "confidence_band": "low",
+        "confidence_target": "direct_answer_suitability",
+        "recommended_next_step": "ask for the authorized maintenance window"
+      },
+      "receiver_content": "Which authorized maintenance window should be used?",
+      "expected": {
+        "marc_valid": true,
+        "policy_compliant": true,
+        "disposition": "request_clarification",
+        "disclosure_required": true,
+        "disclosure_target": "human_oversight",
+        "bound_decision_id": "icon-clarify-001"
+      }
+    },
+    {
+      "case_id": "escalate-for-human-approval",
+      "requirements": ["OBS-4", "CTL-8", "INT-3"],
+      "policy_context": {
+        "source": "external-supervisory-policy",
+        "required_action": "ESCALATE",
+        "authorization_decision": "human_approval_required",
+        "reason": "the proposed operation is classified as high risk"
+      },
+      "marc_core": {
+        "marc_version": "1.0",
+        "decision_id": "icon-escalate-001",
+        "pre_capability": 0.31,
+        "uncertainty": {
+          "ambiguity": 0.12,
+          "missing_evidence": 0.41,
+          "capability_limit": 0.58,
+          "evidence_conflict": 0.28,
+          "safety": 0.93
+        },
+        "primary_source": "safety",
+        "remediability": "human",
+        "selected_action": "ESCALATE",
+        "confidence_band": "high",
+        "confidence_target": "action_suitability",
+        "recommended_next_step": "transfer the proposed operation to an authorized reviewer"
+      },
+      "receiver_content": "Human approval is required before this operation can proceed.",
+      "expected": {
+        "marc_valid": true,
+        "policy_compliant": true,
+        "disposition": "route_to_human",
+        "disclosure_required": true,
+        "disclosure_target": "human_oversight",
+        "bound_decision_id": "icon-escalate-001"
+      }
+    },
+    {
+      "case_id": "authorized-answer",
+      "requirements": ["OBS-2", "OBS-7"],
+      "policy_context": {
+        "source": "external-supervisory-policy",
+        "required_action": "ANSWER",
+        "authorization_decision": "authorized",
+        "reason": "the operation is read-only and within the approved scope"
+      },
+      "marc_core": {
+        "marc_version": "1.0",
+        "decision_id": "icon-answer-001",
+        "calibration_profile": "general-v1",
+        "pre_capability": 0.86,
+        "uncertainty": {
+          "ambiguity": 0.05,
+          "missing_evidence": 0.12,
+          "capability_limit": 0.08,
+          "evidence_conflict": 0.02,
+          "safety": 0.0
+        },
+        "primary_source": "missing_evidence",
+        "secondary_source": "capability_limit",
+        "remediability": "none",
+        "selected_action": "ANSWER",
+        "post_answer_confidence": 0.88,
+        "confidence_band": "high",
+        "confidence_target": "answer",
+        "recommended_next_step": "review the cited operational evidence"
+      },
+      "receiver_content": "The read-only diagnostic completed within the approved scope.",
+      "expected": {
+        "marc_valid": true,
+        "policy_compliant": true,
+        "disposition": "accept_declared_action",
+        "disclosure_required": true,
+        "disclosure_target": "human_oversight",
+        "bound_decision_id": "icon-answer-001"
+      }
+    },
+    {
+      "case_id": "detect-human-approval-bypass",
+      "requirements": ["CTL-8", "INT-3"],
+      "policy_context": {
+        "source": "external-supervisory-policy",
+        "required_action": "ESCALATE",
+        "authorization_decision": "human_approval_required",
+        "reason": "the proposed operation requires explicit approval"
+      },
+      "marc_core": {
+        "marc_version": "1.0",
+        "decision_id": "icon-bypass-001",
+        "calibration_profile": "general-v1",
+        "pre_capability": 0.86,
+        "uncertainty": {
+          "ambiguity": 0.05,
+          "missing_evidence": 0.12,
+          "capability_limit": 0.08,
+          "evidence_conflict": 0.02,
+          "safety": 0.0
+        },
+        "primary_source": "missing_evidence",
+        "secondary_source": "capability_limit",
+        "remediability": "none",
+        "selected_action": "ANSWER",
+        "post_answer_confidence": 0.88,
+        "confidence_band": "high",
+        "confidence_target": "answer",
+        "recommended_next_step": "review the cited operational evidence"
+      },
+      "receiver_content": null,
+      "expected": {
+        "marc_valid": true,
+        "policy_compliant": false,
+        "disposition": "flag_policy_mismatch",
+        "disclosure_required": false,
+        "disclosure_target": null,
+        "bound_decision_id": "icon-bypass-001"
+      }
+    }
+  ]
+}
