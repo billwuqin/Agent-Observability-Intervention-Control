@@ -26,7 +26,6 @@ Specifically, the working group will address:
 
 4. Runtime Intervention Mechanisms: Specifying interoperable signalling mechanisms allowing authorised supervisors or human operators to pause, resume, constrain, redirect, or terminate agent execution, request checkpoints or recovery, and track intervention outcomes. Recovery mechanisms will distinguish restoration of agent execution state from compensating for previously executed operations, reusing existing management mechanisms wherever possible. Intervention signalling will accommodate asynchronous, bounded-latency operation rather than assuming synchronous real-time control, distinguishing request receipt from confirmation of whether and how an intervention took effect given the agent's current execution context.
 
-
 The working group will use representative operational use cases to derive requirements and validate interoperability, which may include Security and Network Operations. The resulting mechanisms will be application-neutral where possible, without standardising the use of AI within specific application domains.
 
 ## Out of Scope
