@@ -18,6 +18,7 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
    - Parisa Foroughi <parisa.foroughi@nokia.com>
    - Zhenqiang Li <lizhenqiang@chinamobile.com>
    - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
+   - Diego Lopez <diego.r.lopez@telefonica.com>
    - Cheng Zhou <zhouchengyjy@chinamobile.com>
    - Hesham ElBakoury <helbakoury@gmail.com>
    - Justin D. Kintzele <jkintzele@jdieselny.com>
