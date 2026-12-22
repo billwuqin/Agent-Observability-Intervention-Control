@@ -263,7 +263,9 @@ An agent's execution trajectory is the raw, step-by-step log of what happened du
 
 * Memory Governance prevents Error Propagation: If an agent hallucinates or takes a suboptimal path during a trajectory, distilling that flawed run into long-term memory will poison future decisions. Governance requires validating or approving trajectories (e.g., via human-on-the-loop or a Network Digital Twin) before they are committed to persistent operational memory.
 
-# OpenShell vs ICON Enforcement Plane
+# NVIDIA OpenShell vs ICON Enforcement Plane
+
+NVIDIA OpenShell fits directly into the Enforcement Plane of the IETF ICON framework—specifically as an OS- and network-level Policy Enforcement Point (PEP) for individual agent workloads—though it only covers a subset of ICON's broader governance requirements.
 
 * Policy Enforcement Point (PEP). ICON requires the Enforcement Plane to translate abstract safety policies into concrete runtime guardrails. OpenShell's Supervisor and Policy Engine do exactly this at the infrastructure boundary—enforcing Linux Landlock filesystem rules, seccomp syscall filters, and L7 HTTP proxy rules (Allow/Deny) outside the agent's process space.
 
