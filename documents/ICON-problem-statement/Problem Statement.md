@@ -547,6 +547,11 @@ As highlighted above intervention mechanisms exist in primitive and framework-sp
   that continuously monitors agent behaviour against control policies and automatically triggers a proportionate intervention
   response when a deviation is detected
 
+- Existing intervention mechanisms operate on enforcement components with different lifecycles and enforcement capabilities. An
+  intervention successfully applied to one component may not affect related execution activities managed by other components.
+  Without consistent semantics for intervention scope and enforcement outcomes, independent supervisory systems cannot reliably
+  determine whether the intended intervention has been fully or partially enforced across heterogeneous implementations.
+
 ## Limitations of Trust & Security Control Approaches
 
 From the I&C perspective following are some of the key limitations in incorporating Security controls in agent.
