@@ -50,7 +50,7 @@ To maintain a focused scope and avoid overlap with other standards efforts both 
 
 The working group will produce the following initial deliverables:
 
-1. Architecture for Intervention, Control, and Observability of Networked Autonomous Agents (Informational): Defines the operational gaps, threat/failure modes, architectural components (Supervisory and Enforcement Planes), and functional requirements for runtime agent oversight.
+1. Architecture for Intervention, Control, and Observability of Networked Autonomous Agents (Informational): Defines the operational gaps, threat/failure modes, architectural components (Supervisory and Enforcement Planes), and functional requirements for runtime agent oversight - validated against a primary Network Operations demonstrating use case with measurable criteria for observation completeness, bounded intervention latency, and outcome confirmation.
 
 2. Agent Observability Data Model (Standards Track): Specifies a structured data model and event schema for streaming continuous agent execution trajectories, state transitions, behavioral drift signals, and the record of authorization decisions applying to each action (including the result of each check evaluated and whether a check was attempted).
 
