@@ -9,19 +9,19 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
 - Responsible AD: TBD
 - BOF proponents:
 
-   - Qin Wu <bill.wu@huawei.com>
-   - Giuseppe Fioccola <giuseppe.fioccola@huawei.com>
-   - Daniele Ceccarelli <dceccare@cisco.com>
-   - Daniel King <d.king@lancaster.ac.uk>
-   - Reza Rokui <rrokui@ciena.com>
-   - Swamynathan B <swamynathan.b@nokia.com>
-   - Parisa Foroughi <parisa.foroughi@nokia.com>
-   - Zhenqiang Li <lizhenqiang@chinamobile.com>
-   - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
-   - Diego Lopez <diego.r.lopez@telefonica.com>
-   - Cheng Zhou <zhouchengyjy@chinamobile.com>
-   - Hesham ElBakoury <helbakoury@gmail.com>
-   - Justin D. Kintzele <jkintzele@jdieselny.com>
+    - Qin Wu <bill.wu@huawei.com>
+    - Daniel King <d.king@lancaster.ac.uk>
+    - Daniele Ceccarelli <dceccare@cisco.com>
+    - Reza Rokui <rrokui@ciena.com>
+    - Swamynathan B <swamynathan.b@nokia.com>
+    - Parisa Foroughi <parisa.foroughi@nokia.com>
+    - Cheng Zhou <zhouchengyjy@chinamobile.com>
+    - Zhenqiang Li <lizhenqiang@chinamobile.com>
+    - Luis M. Contreras <luismiguel.contrerasmurillo@telefonica.com>
+    - Diego Lopez <diego.r.lopez@telefonica.com>
+    - Hesham ElBakoury <helbakoury@gmail.com>
+    - Justin D. Kintzele <jkintzele@jdieselny.com>
+    - Giuseppe Fioccola <giuseppe.fioccola@huawei.com>
 
 - Number of people expected to attend: 100
 - Length of session (1 or usually 2 hours): 2 hours
