@@ -330,7 +330,6 @@ Operators need to supervise autonomous agents executing multi-step workflows acr
 Using ICON, a supervisor independently observes execution trajectories, operational constraints, and per-action authorization records at mediating gateways; issues an out-of-band pause or constraint update to stop further changes; independently verifies which actions are still in progress versus already applied; and triggers execution checkpoint restoration alongside network-layer compensating rollback (e.g., via NETCONF) for changes that have already taken effect.
 
 +----------+   +------------+   +---------+   +----------------------+
-
 |Supervisor|   | Mediating  |   |  Agent  |   |  Rollback Orch. &    |
 |  (ICON)  |   |Gateway(PEP)|   | Runtime |   |  Network Controller  |
 +----+-----+   +------+-----+   +----+----+   +----------+-----------+
