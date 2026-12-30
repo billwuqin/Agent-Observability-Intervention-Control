@@ -327,7 +327,7 @@ and external tool servers or MCP server and provide the folowing capabilties:
 
 Operators need to supervise autonomous agents executing multi-step workflows across vendor and management boundaries. For example, suppose an agent is making a series of network configuration changes and service begins to degrade: WIMSE and OAuth authenticate the workload and authorize its initial delegated token scope, AgentProto carries cooperative task messages, and AUDIT logs compliance records for post-hoc review—yet none of these mechanisms evaluate runtime behavioral drift or provide out-of-band supervisory intervention while valid-token calls remain in flight. Using ICON, a supervisor independently observes execution trajectories, operational constraints, and per-action authorization records at mediating gateways; issues an out-of-band pause or constraint update to stop further changes; independently verifies which actions are still in progress versus already applied; and triggers execution checkpoint restoration alongside network-layer compensating rollback (e.g., via NETCONF) for changes that have already taken effect.
 
-
+~~~~
 +----------+   +------------+   +---------+   +----------------------+
 
 |Supervisor|   | Mediating  |   |  Agent  |   |  Rollback Orch. &    |
@@ -371,6 +371,7 @@ Operators need to supervise autonomous agents executing multi-step workflows acr
      | <==============+==============+================== |
      | (7) Verify Service & Operational State Restoration|  <-- (C) Closed-Loop Check
 +----+-----+   +------+-----+   +----+----+   +----------+-----------+
+~~~~
 
 # Hackathon Implementations
 
