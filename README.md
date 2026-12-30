@@ -329,48 +329,47 @@ Operators need to supervise autonomous agents executing multi-step workflows acr
 
 Using ICON, a supervisor independently observes execution trajectories, operational constraints, and per-action authorization records at mediating gateways; issues an out-of-band pause or constraint update to stop further changes; independently verifies which actions are still in progress versus already applied; and triggers execution checkpoint restoration alongside network-layer compensating rollback (e.g., via NETCONF) for changes that have already taken effect.
 
-=============================================================================
-+----------+   +------------+   +---------+   +----------------------+
-|Supervisor|   | Mediating  |   |  Agent  |   |  Rollback Orch. &    |
-|  (ICON)  |   |Gateway(PEP)|   | Runtime |   |  Network Controller  |
-+----+-----+   +------+-----+   +----+----+   +----------+-----------+
-     |                |              |                   |
-     |                | <-- [WIMSE / OAuth] -----------> |
-     |                | (1) Workload identity & token    |
-     |                |     delegation scope established |
-     |                |              |                   |
-     |                |              | <-- [AGENTPROTO]  |
-     |                |              | (2) Cooperative   |
-     |                |              |   task messaging  |
-     |                |              |                   |
-     |                | <- Tool 1 ---+                   |
-     |                | -- Config Change 1 ------------> |
-     | <--[ICON Obs]--+              |                   |
-     | (3) Trajectory,| -- [AUDIT] -> (Post-Hoc Log)     |
-     |   drift & authz| <- Tool 2 ---+                   |
-     |   check results| -- Config Change 2 ------------> |
-     |                |              |                   |
-     | <======= Telemetry: Service Degradation ========= |
-     |                |              |                   |
-     | --[ICON Ctrl]->|              |                   |
-     | (4) Out-of-band| <- Tool 3 ---+                   |
-     | Pause/Constrain| -- Rejected (Blocked by PEP)     |
-     |                |              |                   |
-     | <--[ICON Obs]--+              |                   |
-     | (5) Independent|              |                   |
-     | outcome status:|              |                   |
-     | - Tool 1,2:Done|              |                   |
-     | - Tool 3:Stop'd|              |                   |
-     |                |              |                   |
-     | --[ICON Ctrl]->| -- Checkpoint Restore ---------> |  <-- (A) Agent State
-     | (6) Trigger    |              |                   |
-     |  Rollback &    |              |                   |
-     |  Recovery -----+--------------+-----------------> |  <-- (B) Network State:
-     |                |              |  Execute NETCONF  |          Compensating NETCONF
-     |                |              |  Rollback         |          Rollback executes here
-     | <==============+==============+================== |
-     | (7) Verify Service & Operational State Restoration|  <-- (C) Closed-Loop Check
-+----+-----+   +------+-----+   +----+----+   +----------+-----------+
+ +----------+   +------------+   +---------+   +----------------------+
+ |Supervisor|   | Mediating  |   |  Agent  |   |  Rollback Orch. &    |
+ |  (ICON)  |   |Gateway(PEP)|   | Runtime |   |  Network Controller  |
+ +----+-----+   +------+-----+   +----+----+   +----------+-----------+
+      |                |              |                   |
+      |                | <-- [WIMSE / OAuth] -----------> |
+      |                | (1) Workload identity & token    |
+      |                |     delegation scope established |
+      |                |              |                   |
+      |                |              | <-- [AGENTPROTO]  |
+      |                |              | (2) Cooperative   |
+      |                |              |   task messaging  |
+      |                |              |                   |
+      |                | <- Tool 1 ---+                   |
+      |                | -- Config Change 1 ------------> |
+      | <--[ICON Obs]--+              |                   |
+      | (3) Trajectory,| -- [AUDIT] -> (Post-Hoc Log)     |
+      |   drift & authz| <- Tool 2 ---+                   |
+      |   check results| -- Config Change 2 ------------> |
+      |                |              |                   |
+      | <======= Telemetry: Service Degradation ========= |
+      |                |              |                   |
+      | --[ICON Ctrl]->|              |                   |
+      | (4) Out-of-band| <- Tool 3 ---+                   |
+      | Pause/Constrain| -- Rejected (Blocked by PEP)     |
+      |                |              |                   |
+      | <--[ICON Obs]--+              |                   |
+      | (5) Independent|              |                   |
+      | outcome status:|              |                   |
+      | - Tool 1,2:Done|              |                   |
+      | - Tool 3:Stop'd|              |                   |
+      |                |              |                   |
+      | --[ICON Ctrl]->| -- Checkpoint Restore ---------> |  <-- (A) Agent State
+      | (6) Trigger    |              |                   |
+      |  Rollback &    |              |                   |
+      |  Recovery -----+--------------+-----------------> |  <-- (B) Network State:
+      |                |              |  Execute NETCONF  |          Compensating NETCONF
+      |                |              |  Rollback         |          Rollback executes here
+      | <==============+==============+================== |
+      | (7) Verify Service & Operational State Restoration|  <-- (C) Closed-Loop Check
+ +----+-----+   +------+-----+   +----+----+   +----------+-----------+
 
 # Hackathon Implementations
 
