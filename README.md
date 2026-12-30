@@ -329,11 +329,9 @@ Operators need to supervise autonomous agents executing multi-step workflows acr
 
 ~~~~
 +----------+   +------------+   +---------+   +----------------------+
-
 |Supervisor|   | Mediating  |   |  Agent  |   |  Rollback Orch. &    |
 |  (ICON)  |   |Gateway(PEP)|   | Runtime |   |  Network Controller  |
 +----+-----+   +------+-----+   +----+----+   +----------+-----------+
-
      |                |              |                   |
      |                | <-- [WIMSE / OAuth] -----------> |
      |                | (1) Workload identity & token    |
