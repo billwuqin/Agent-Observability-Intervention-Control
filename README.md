@@ -1,5 +1,5 @@
-ICON FAQ
-# What is ICON:
+# ICON FAQ
+## What is ICON:
 
 ICON focuses on addressing non deterministic behaivior exhibiting by AI Agent,
 -	It is built on top of continuous observability of AI agent behavior;
@@ -8,7 +8,7 @@ ICON focuses on addressing non deterministic behaivior exhibiting by AI Agent,
 
 -	Enable the control of what an agent is permitted to do before and during action execution.
 
-# Who are the Consumers of ICON related technologies?
+## Who are the Consumers of ICON related technologies?
 
 a. Network Operators:
 
@@ -67,7 +67,7 @@ c. Technial and Governance Teams
  * Chief Information Security Officers (CISOs) & Risk Leaders
    - e.g., Enforce company-wide AI policies and maintain audit trails for regulators
 
-# Why ICON?
+## Why ICON?
 
 As Agentic AI systems are increasingly integrated into
 autonomous workflows and critical infrastructure, traditional AI guardrails with static
@@ -90,7 +90,7 @@ e.g.,
       human-AI semantic intent exchange hinder timely risk mitigation
       and state recovery during boundary violations by autonmous agents.
 
-# What are the Expected ICON Deliverables?
+## What are the Expected ICON Deliverables?
 
 ICON focuses on defining generic building blocks including:
 
@@ -105,7 +105,7 @@ ICON focuses on defining generic building blocks including:
 which can be applied to various different use cases, not limited to network management cases.
 which is similar to what AUDIT did. 
 
-# What are Key Applications of ICON Related Technologies
+## What are Key Applications of ICON Related Technologies
 
 - AI guardrail Application
 
@@ -117,7 +117,7 @@ which is similar to what AUDIT did.
 
 - Human Oversight Application
 
-# Pointers to Relevant Work (I-Ds, Draft Charter, Side meeting materials)
+## Pointers to Relevant Work (I-Ds, Draft Charter, Side meeting materials)
 
 I-Ds:
 
@@ -136,13 +136,13 @@ Side Meeting Materials:
   * https://github.com/billwuqin/Agent-Observability-Intervention-Control/tree/main/presentation
 
 
-# Do We have a Dedicated Mailing List for ICON?
+## Do We have a Dedicated Mailing List for ICON?
 
 Yes, A Dedicated Mailing List has been created for "Agent Observability, Intervention and Control"
 
 The current discussion is on the ICON mailing list <icon@ietf.org>
 
-# What is Human oversight/ Human on the Loop?
+## What is Human oversight/ Human on the Loop?
 
 The practice of delegating authority to autonomous agents with guardaril policies or constraints and keeping humans away from being actively
 involved in continuously monitoring of Autonomous agents and provide on demand intervention
@@ -150,7 +150,7 @@ or control on the Autonmous Agents if needed. This practice prevent Humans suffe
 In the agent trajectory management, it ensures that Autonomous Agents do not go off the rails, violate safety protocols, or waste resources.
 It transforms a fully autonomous "black box" into a controllable and collaborative system.
 
-# Human on the Loop vs Human in the Loop
+## Human on the Loop vs Human in the Loop
 
 Note that ICON focuses on ***Human on the loop***.
 Human-on-the-Loop (HOTL) allows an agent to act autonomously while a human monitors the trajectory and intervenes or control only when
@@ -163,7 +163,7 @@ necessary whereas Human-in-the-Loop (HITL) requires explicit human approval befo
 |Speed&Scalability|High throughput; allows multi-agent workflows to run continuously at machine speed|scales poorly if humans must approve routine steps|
 |Delegation Model|Bounded delegation — Authority is pre-delegated with Guardrail policies|Real time continous delegation — Authority is granted per action or short-lived task|
 
-# How is ICON different from Traditonal AI Guardrail?
+## How is ICON different from Traditonal AI Guardrail?
 
  Traditional AI guardrails operate at fixed transition points — filtering prompts at the LLM input, validating responses at the LLM
  output, and checking static rules before a tool call. They assume dangerous behaviors can be predicted upfront and blocked with
@@ -192,7 +192,7 @@ necessary whereas Human-in-the-Loop (HITL) requires explicit human approval befo
  * Distributed Concurrency & Resource Locking:
    The Enforcement Plane prevents multiple autonomous agents from executing conflicting changes on the same shared resource simultaneously.
 
-# Traditional Network OAM vs ICON Observability
+## Traditional Network OAM vs ICON Observability
 
 Just as OAM was created to give human operators visibility into black-box packet forwarding, ICON Observability was created to give human
 supervisors visibility into non-deterministic AI agents.
@@ -207,7 +207,7 @@ whether the agent was uncertain when it acted.
 |Key Mechanism|IOAM headers, active/passive probes, SNMP/NETCONF/YANG telemetry|Extended OpenTelemetry (OTel) traces/metrics, audit logs, and decision records (like MARC-Core)|
 |Primary Goal|Detect network faults, verify forwarding paths, and maintain data-plane resilience|Detect agent hallucinations/drift, establish accountability, and trigger safe intervention or rollback|
 
-# Network Behavior Data vs Agent Behavior Data
+## Network Behavior Data vs Agent Behavior Data
 
 Network Behavior Data describes how the network is performing and reacting, while Agent Behavior Data describes how the AI agent is reasoning, interacting, and acting upon that network.
 
@@ -223,7 +223,7 @@ Take BGP Flapping as an example, during an automated remediation workflow, both 
 2. Agent Behavior Data (Cognition & Action): The agent ingests the syslog, forms a hypothesis ("interface flap due to optical degradation"), calls get-interface-optics, proposes a disable-interface RPC, receives a permit decision from NACM/PDP, and executes the RPC.
 3. Network Behavior Data (Outcome): Router A's interface state transitions to admin-down, IGP reconverges within 200 ms, and packet loss drops to zero.
 
-# Inference Serving Telemetry vs ICON Observability
+## Inference Serving Telemetry vs ICON Observability
 
 Agent observability monitors the the autonomous agent making decisions, while inference-serving telemetry monitors the workload (the production AI models and infrastructure being managed or called).
 Separating agent observability related metrics (how healthy the agent is) from inference serving telemetry (how healthy the managed AI data center is) allows supervisors to distinguish an unhealthy agent from a degraded network/compute environment.
@@ -242,7 +242,7 @@ Suppose a network incident occurs at t = 0s:
 4. Total Agent Reasoning Latency = 7.8s before the tool is even invoked.
 Here, TTFT and TPOT directly measure how fast the agent thinks, independent of whatever system the agent is managing.
 
-# How Cedar and Rego are related to ICON Policy Control Component?
+## How Cedar and Rego are related to ICON Policy Control Component?
 
 Policies are written in a programming language, such as Rego or Cedar. Cedar and OPA Rego act as concrete Policy Decision Points (PDPs) that fulfill the runtime control, guardrail, and authorization requirements defined in the IETF ICON architecture. ICON architecture doesn't mandate a specific policy language.
 
@@ -256,7 +256,7 @@ Policies are written in a programming language, such as Rego or Cedar. Cedar and
 
 * Observability & Accountability Trails: ICON requires logging execution trajectories and decision logic. Both OPA (via Decision Logs) and Cedar produce structured evaluation traces showing exactly which policy rule allowed, denied, or triggered a human escalation.
 
-# How Agent Execution Trajectory and Memory are related to ICON Observability Component?
+## How Agent Execution Trajectory and Memory are related to ICON Observability Component?
 
 An agent's execution trajectory is the raw, step-by-step log of what happened during a single task, while the agent memory is the accumulated knowledge extracted from those trajectories to guide future tasks.
 
@@ -264,7 +264,7 @@ An agent's execution trajectory is the raw, step-by-step log of what happened du
 
 * Memory Governance prevents Error Propagation: If an agent hallucinates or takes a suboptimal path during a trajectory, distilling that flawed run into long-term memory will poison future decisions. Governance requires validating or approving trajectories (e.g., via human-on-the-loop or a Network Digital Twin) before they are committed to persistent operational memory.
 
-# NVIDIA OpenShell vs ICON Enforcement Plane
+## NVIDIA OpenShell vs ICON Enforcement Plane
 
 NVIDIA OpenShell fits directly into the Enforcement Plane of the IETF ICON framework—specifically as an OS- and network-level Policy Enforcement Point (PEP) for individual agent workloads—though it only covers a subset of ICON's broader governance requirements.
 
@@ -274,7 +274,7 @@ NVIDIA OpenShell fits directly into the Enforcement Plane of the IETF ICON frame
 
 * Telemetry Generation. The Enforcement Plane must emit structured operational data upward to the Supervisory Plane. OpenShell natively logs process executions, filesystem access, and proxy decisions, which can feed into an ICON observability pipeline.
 
-# What has been observed through ICON Observability Component?
+## What has been observed through ICON Observability Component?
 
 * Agent Behavior and Execution Paths:
 
@@ -291,7 +291,7 @@ and multi-agent collaborations.
 Monitoring evaluates agents in production environments to detect operational anomalies, performance degradation, or deviations from expected
 behavior over time.
 
-# What needs to be Controlled by ICON Controlled Component?
+## What needs to be Controlled by ICON Controlled Component?
 
 * Agent Execution Guardrails and Risk Control
 
@@ -301,7 +301,7 @@ behavior over time.
 
 * Resilience
 
-# What needs to be Intervened by ICON Intervention Component?
+## What needs to be Intervened by ICON Intervention Component?
 
 * Runtime Execution Intervention
 
@@ -311,7 +311,7 @@ behavior over time.
 
 * Correction
 
-# Where ICON Enforcement plane is placed?
+## Where ICON Enforcement plane is placed?
 
 Where ICON Enforcement plan is place is implementation specific. One of options is to make ICON Enforcement plane place at the unfied
 agent gateway. The unified agent gateway can be part of orchestration layer or network layer or network element layer
@@ -324,7 +324,7 @@ and external tool servers or MCP server and provide the folowing capabilties:
 
 * Execute cascading kill switches
 
-# Worked example to show the interoperability gap against AgentProto, AUDIT, WIMSE, and OAuth
+## Worked example to show the interoperability gap against AgentProto, AUDIT, WIMSE, and OAuth
 
 Worked Example Note: The example should show what ICON observes, what ICON can stop or roll back, and what the other efforts already cover.
 
@@ -396,7 +396,7 @@ the Gateway, Agent, and Controller.
 (7) Independent service and configuration-state verification
 ~~~~
 
-# Hackathon Implementations
+## Hackathon Implementations
 
 - [AgentOps observability and failure diagnosis prototype](<Hackathon/IETF 127/running code/agentops/README.md>): runtime measurements, normalized trajectories, anomaly detection, evidence-based attribution, reproducible scenarios and tests.
 - [Agent Control and Enforcement Plane](<Hackathon/IETF 127/running code/control_plane/README.md>): the component that decides whether a proposed network mutation is permitted or refused
