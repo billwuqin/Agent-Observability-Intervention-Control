@@ -57,6 +57,10 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
     authentication and authorisation mechanisms for supervisory access and existing network management
     mechanisms for observing network state and applying or reversing configuration changes.
 
+    Where authorization-decision records are carried in runtime supervisory telemetry, ICON will coordinate
+    with AUDIT to reuse or reference their record schema rather than defining a competing audit
+    format.
+
     Where required, ICON will define profiles, extensions, or new protocols only where interoperability
     gaps are demonstrated.
 
