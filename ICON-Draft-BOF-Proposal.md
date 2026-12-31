@@ -9,9 +9,6 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
 
 - Status: WG forming
 - Responsible AD: Mahesh Jethanandani
-- BOF proponents:
-
-- Responsible AD: TBD
 
 - BOF proponents:
     - Qin Wu <bill.wu@huawei.com>
