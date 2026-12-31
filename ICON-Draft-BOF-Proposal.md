@@ -122,4 +122,4 @@ The BoF will assess whether to form an Operations and Management (OPS) working g
         - https://datatracker.ietf.org/doc/draft-pei-opsawg-agentops-observability/
         - https://datatracker.ietf.org/doc/draft-c4tz-marc/
     - Worked Example and ICON FAQ:
-        - https://github.com/billwuqin/Agent-Observability-Intervention-Control/blob/main/README.md
+        - https://github.com/billwuqin/Agent-Observability-Intervention-Control/blob/main/README.md#worked-example-to-show-the-interoperability-gap-against-agentproto-audit-wimse-and-oauth
