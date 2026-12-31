@@ -20,7 +20,7 @@ policy constraints or immediately suspend, redirect, or terminate agent executio
 Single-vendor SDKs and point-to-point adapters cannot solve governance across multi-vendor deployments where distinct organizations
 or administrative domains deploy independently developed agents against shared infrastructure and heterogeneous gateways. Without
 standardized on-the-wire interoperability, every pairing of agent runtime, supervisory controller, and enforcement gateway requires
-custom integration, breaking consistent policy enforcement, and deterministic runtime intervention. This requires interoperable
+custom integration, breaking consistent policy enforcement and deterministic runtime intervention. This requires interoperable
 representations of agent execution behavior and operational state, together with intervention semantics that allow supervisors to
 understand the scope and effects of supervisory intervention across heterogeneous components and management tools.
 
@@ -156,7 +156,7 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 * T + 4 months: Adopt Architecture document as a WG item.
 
-* T + 6 months: Adopt initial drafts for the Agent Observability Data Model and the Agent Control and Runtime Intervention Protocol.
+* T + 6 months: Adopt initial drafts for the Agent Observability Data Model and the Agent Control and Runtime Intervention Mechanisms.
 
 * T + 12 months: Submit Architecture document to the IESG for publication as Informational.
 
@@ -164,6 +164,6 @@ ICON will coordinate closely with relevant IETF/IRTF groups and external communi
 
 * T + 18 months: Submit Agent Observability Data Model to the IESG for publication as Proposed Standard.
 
-* T + 22 months: Submit Agent Control and Runtime Intervention Protocol to the IESG for publication as Proposed Standard.
+* T + 22 months: Submit Agent Control and Runtime Intervention Mechanisms to the IESG for publication as Proposed Standard.
 
 * T + 24 months: Submit Operational and Security Considerations document to the IESG for publication as Informational.
