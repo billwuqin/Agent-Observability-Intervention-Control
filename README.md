@@ -327,9 +327,22 @@ and external tool servers or MCP server and provide the folowing capabilties:
 
 Worked Example Note: The example should show what ICON observes, what ICON can stop or roll back, and what the other efforts already cover.
 
-Operators need to supervise autonomous agents executing multi-step workflows across vendor and management boundaries. For example, suppose an agent is making a series of network configuration changes and service begins to degrade: WIMSE and OAuth authenticate the workload and authorize its initial delegated token scope, AgentProto carries cooperative task messages, and AUDIT logs compliance records for post-hoc review - yet none of these mechanisms evaluate runtime behavioral drift or provide out-of-band supervisory intervention while valid-token task message exchange calls remain in flight. 
+Operators need to supervise autonomous agents executing multi-step workflows across vendor and management boundaries. For example, suppose an
+agent is making a series of network configuration changes and service begins to degrade: WIMSE and OAuth authenticate the workload and authorize
+its initial delegated token scope, AgentProto carries cooperative task messages, and AUDIT logs compliance records for post-hoc review - yet none
+of these mechanisms evaluate runtime behavioral drift or provide out-of-band supervisory intervention while valid-token task message exchange
+calls remain in flight. 
 
-Using ICON, a supervisor independently observes execution trajectories, operational constraints, and per-action authorization records at mediating gateways; issues an out-of-band pause or constraint update to stop further changes; independently verifies which actions are still in progress versus already applied; and triggers execution checkpoint restoration alongside network-layer compensating rollback (e.g., via NETCONF) for changes that have already taken effect.
+Using ICON, a supervisor independently observes execution trajectories, operational constraints, and per-action authorization records at mediating
+gateways; issues an out-of-band pause or constraint update to stop further changes; independently verifies which actions are still in progress
+versus already applied; and triggers execution checkpoint restoration alongside network-layer compensating rollback (e.g., via NETCONF) for
+changes that have already taken effect.
+
+In this scenario, four independently developed components must interoperate across vendor boundaries: an Operator Supervisor, a Mediating Gateway
+(PEP), a Vendor Agent Runtime, and a Network Controller. While WIMSE/OAuth, AgentProto, and AUDIT handle identity, peer task messaging, and post-hoc
+logs, none define the wire exchanges needed for the Gateway to stream boundary-captured trajectories and per-action authorization checks to the
+Supervisor, or for the Supervisor to send asynchronous PAUSE/CONSTRAIN/ROLLBACK commands and receive receipt-versus-effect confirmations across
+the Gateway, Agent, and Controller.
 
 ~~~~
 +----------+   +------------+   +---------+   +----------------------+
