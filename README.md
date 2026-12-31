@@ -1,3 +1,4 @@
+ICON FAQ
 # What is ICON:
 
 ICON focuses on addressing non deterministic behaivior exhibiting by AI Agent,
@@ -385,7 +386,14 @@ the Gateway, Agent, and Controller.
      |                |              |  Rollback         |          Rollback executes here
      | <==============+==============+================== |
      | (7) Verify Service & Operational State Restoration|  <-- (C) Closed-Loop Check
-+----+-----+   +------+-----+   +----+----+   +----------+-----------+
+
+(1) Identity and delegated authorization binding
+(2) AgentProto dialog/lifecycle management
+(3) ICON observation and AUDIT evidence correlation
+(4) Out-of-band pause/constraint enforced at the boundary
+(5) Command acceptance versus network-effect status
+(6) Agent-state recovery and network rollback/compensation
+(7) Independent service and configuration-state verification
 ~~~~
 
 # Hackathon Implementations
