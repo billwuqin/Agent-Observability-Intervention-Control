@@ -341,7 +341,7 @@ changes that have already taken effect.
 
 In this scenario, four independently developed components must interoperate across vendor boundaries: an Operator Supervisor, a Mediating Gateway
 (PEP), a Vendor Agent Runtime, and a Network Controller. While WIMSE/OAuth, AgentProto, and AUDIT handle identity, peer task messaging, and post-hoc
-logs, none define the wire exchanges needed for the Gateway to stream boundary-captured trajectories and per-action authorization checks to the
+logs respectively, none define the wire exchanges needed for the Gateway to stream boundary-captured trajectories and per-action authorization checks to the
 Supervisor, or for the Supervisor to send asynchronous PAUSE/CONSTRAIN/ROLLBACK commands and receive receipt-versus-effect confirmations across
 the Gateway, Agent, and Controller.
 
@@ -398,7 +398,8 @@ the Gateway, Agent, and Controller.
 
 ## Hackathon Implementations
 
-- [AgentOps observability and failure diagnosis prototype](<Hackathon/IETF 127/running code/agentops/README.md>): runtime measurements, normalized trajectories, anomaly detection, evidence-based attribution, reproducible scenarios and tests.
+- [AgentOps observability and failure diagnosis prototype](<Hackathon/IETF 127/running code/agentops/README.md>): runtime measurements, normalized trajectories, anomaly detection,
+   evidence-based  attribution, reproducible scenarios and tests.
 - [Agent Control and Enforcement Plane](<Hackathon/IETF 127/running code/control_plane/README.md>): the component that decides whether a proposed network mutation is permitted or refused
 - [A2H (agent to human) protocol](https://github.com/twilio-labs/Agent2Human): Agent to Human communication protocol for multi-channel approvals
 - [Agent Control](https://github.com/agentcontrol/agent-control):Enforce runtime guardrails through a centralized control layer; Evaluates inputs and outputs against configurable rules to block prompt injections, PII leakage, and other risks without changing your agent’s code
