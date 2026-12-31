@@ -1,4 +1,5 @@
-# ICON FAQ
+# ICON FAQ (Published: 2025-Nov | Updated: 2026-Dec)
+
 ## What is ICON:
 
 ICON focuses on addressing non deterministic behaivior exhibiting by AI Agent,
