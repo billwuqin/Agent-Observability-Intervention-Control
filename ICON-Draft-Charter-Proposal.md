@@ -85,9 +85,7 @@ asynchronous, bounded-latency operation rather than assuming synchronous real-ti
 of whether and how an intervention took effect given the agent's current execution context. Recovery mechanisms will distinguish restoration
 of agent execution state from compensating for previously executed operations, reusing existing management mechanisms wherever possible.
 
-The working group will use representative operational use cases - primarily drawn from Network Operations and Security Operations - to derive
-requirements and validate interoperability. The resulting mechanisms will be infrastructure- and operations-focused where possible, without
-standardizing the use of AI within specific application domains.
+The working group will use representative operational use cases - primarily drawn from Network Operations and Security Operations - as demonstrating scenarios to derive requirements and validate interoperability, rather than as the boundary of the underlying machinery. The resulting mechanisms will be generic for autonomous agents in managed operational domains, without standardizing the use of AI within specific application domains.
 
 ## Out of Scope
 
