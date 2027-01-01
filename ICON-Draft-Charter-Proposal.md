@@ -65,18 +65,16 @@ supervised agent's mutable execution state.
 Rather than duplicating or replacing existing telemetry pipelines, ICON specifies minimal IETF-standardized governance semantics and
 profiles/bindings to correlate with frameworks such as OpenTelemetry and relevant IETF work. The model captures supervisory signals
 missing from generic tracing - including declared objectives, execution trajectories, operational state, attribution provenance, behavioral
-drift and uncertainty indicators, independent boundary observations, intervention authority, outcome confirmation, and per-action
-authorization decision records (covering check attempts and results). This enables fine-grained attribution and traceability - linking
-infrastructure changes to the responsible agent instance, delegated scope, authorization records, and triggering workflow step for real-time
-evaluation and post-incident debugging while enforcing data minimization.
+drift and uncertainty indicators, independent boundary observations, intervention authority, outcome confirmation. This enables fine-grained
+attribution and traceability - linking infrastructure changes to the responsible agent instance, delegated scope, authorization records, and triggering workflow step for real-time evaluation and post-incident debugging while enforcing data minimization.
 
-3. Dynamic Agent Policy Control Mechanisms: Specifying interoperable mechanisms to communicate, update, and enforce runtime operational
+4. Dynamic Agent Policy Control Mechanisms: Specifying interoperable mechanisms to communicate, update, and enforce runtime operational
 constraints during agent execution, including resource limits, permitted operational scope, attenuated capability bounds, approval
 requirements, and behavioral guardrails. While these mechanisms will bind to and reuse existing IETF identity, authentication, and
 authorization protocols (rather than defining new identity, authentication, or authorization mechanisms), they focus specifically on
 runtime supervisory policy control and enforcement across enforcement points.
 
-4. Runtime Intervention Mechanisms: Specifying interoperable signaling mechanisms allowing authorized supervisors or human operators to
+5. Runtime Intervention Mechanisms: Specifying interoperable signaling mechanisms allowing authorized supervisors or human operators to
 pause, resume, constrain, redirect, or terminate agent execution, request checkpoints or recovery, and track intervention outcomes. Candidate
 protocol interactions include policy decision/enforcement queries, dynamic constraint updates, and asynchronous intervention commands.
 Intervention mechanisms will distinguish the targets, scope, and enforcement guarantees of operations across heterogeneous components,
@@ -119,11 +117,10 @@ The working group will produce the following initial deliverables:
 threat/failure modes (including non-cooperative agents and cross-boundary trust models), architectural components (Supervisory and Enforcement
 Planes), and functional requirements for runtime agent oversight.
 
-2. Agent Observability Data Model (Standards Track): Specifies a structured, privacy-preserving data model and event schema (along with
-bindings/profiles for existing telemetry transports) for streaming continuous agent execution trajectories, state transitions, behavioral
-drift signals, and the record of authorization decisions applying to each action (including the result of each check evaluated and whether
-a check was attempted). To avoid duplicating Security Area work, this model will reuse or reference authorization-decision and audit record
-schemas defined by AUDIT where applicable, focusing ICON's specification on real-time supervisory streaming and operational correlation.
+2. Agent Observability Data Model (Standards Track): Defines a data model and event schema (along with bindings/profiles for existing telemetry
+transports) for real-time supervisory streaming and operational correlation. It represents agent execution trajectories, state transitions,
+execution outcomes (including failures), drift signals, supervisory intervention events, and correlation with managed infrastructure state,
+while providing correlation IDs and extension points so external telemetry, logging, and audit frameworks can wrap or bind to ICON records.
 
 3. Agent Control and Runtime Intervention Mechanisms (Standards Track): Specifies interoperable supervisory control and intervention semantics
 for communicating operational constraints, suspending or resuming agent execution, terminating activities, requesting checkpoints or recovery,
