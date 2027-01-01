@@ -9,7 +9,7 @@
 ## Background and Motivation
 
 Autonomous agents can construct multi-step workflows across heterogeneous, multi-vendor environments. In managed operational
-infrastructure - most notably network operations and security operation environments - multi-vendor tooling, strict reliability
+infrastructures - most notably network operations and security operation environments - multi-vendor tooling, strict reliability
 requirements, and clear operator accountability make ad-hoc governance untenable. Yet these workflows may be long-running and
 complex, rendering static AI guardrails (such as input/output filtering and static boundary alignment) insufficient for high-risk
 actions. Users and providers of AI systems require automated oversight that can monitor observable agent behavior, execution state,
@@ -18,8 +18,8 @@ changes across tools and sub-agents, supervisors or human operators currently la
 policy constraints or immediately suspend, redirect, or terminate agent execution.
 
 Single-vendor SDKs and point-to-point adapters cannot solve governance across multi-vendor deployments where distinct organizations
-or administrative domains deploy independently developed agents against shared infrastructure and heterogeneous gateways. Without
-standardized on-the-wire interoperability, every pairing of agent runtime, supervisory controller, and enforcement gateway requires
+or administrative domains deploy independently-developed agents against shared infrastructure and heterogeneous gateways. Without
+standardized on-the-wire interoperability, every combination of agent runtime, supervisory controller, and enforcement gateway requires
 custom integration, breaking consistent policy enforcement and deterministic runtime intervention. This requires interoperable
 representations of agent execution behavior and operational state, together with intervention semantics that allow supervisors to
 understand the scope and effects of supervisory intervention across heterogeneous components and management tools.
@@ -43,7 +43,7 @@ training methodologies, or reasoning algorithms.
   and policy enforcement points, plus federated coordination across administrative domains under explicitly delegated, bounded authority.
 
 - Non-Cooperative Agents and Control Security: ICON does not assume cooperative agents. For non-cooperative or compromised agents,
-  observability and enforcement rely on out-of-band capture and control at gateways and enforcement planes - independently of the agent's
+  observability and enforcement rely on out-of-band capture and control at gateways and enforcement planes - independent of the agent's
   mutable state - over strongly authenticated, integrity- and replay-protected control channels.
 
 - Privacy and Anti-Surveillance: ICON governs autonomous agents on managed infrastructure, not human users or end-user communications.
@@ -51,11 +51,12 @@ training methodologies, or reasoning algorithms.
   actions, and policy decisions while excluding general human activity and payload content.
 
 Specifically, the working group will address:
+
 1. Architectural Framework: Defining the functional architecture, roles, supervisory and operational authority, enforcement responsibility,
-intervention scope, threat model (including non-cooperative agents), and interactions between human operators, the Agent Supervisory Plane,
+intervention scope, threat models (including non-cooperative agents), and interactions between human operators, the Agent Supervisory Plane,
 and the Agent Enforcement Plane. The architecture will distinguish automated supervisory decisions, human-in-the-loop approval,
 human-on-the-loop supervision, and operational constraint enforcement across independently managed enforcement components. It will support
-deployments spanning varying visibility, trust, and management boundaries - accommodating both directly instrumented, managed agents and
+deployments spanning varying visibility, trust, and management boundaries - accommodating both directly instrumented managed agents, and
 unmanaged or external agents where observation and enforcement occur at mediating gateways and tool interfaces - while ensuring that
 supervisory observability, authorization-decision, and intervention records can be captured at those boundaries independently of the
 supervised agent's mutable execution state.
