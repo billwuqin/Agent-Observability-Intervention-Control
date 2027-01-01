@@ -117,10 +117,10 @@ The working group will produce the following initial deliverables:
 threat/failure modes (including non-cooperative agents and cross-boundary trust models), architectural components (Supervisory and Enforcement
 Planes), and functional requirements for runtime agent oversight.
 
-2. Agent Observability Data Model (Standards Track): Defines a data model, event schema, and transport bindings for real-time supervisory
-streaming and operational correlation. It represents agent execution trajectories, state transitions, execution outcomes (including failures),
-drift signals, supervisory intervention events, and correlation with managed infrastructure state, while providing correlation IDs and
-extension points so external telemetry, logging, and audit frameworks can wrap or bind to ICON records.
+2. Agent Observability Data Model (Standards Track): Defines a data model and event schema (along with bindings/profiles for existing telemetry
+transports) for real-time supervisory streaming and operational correlation. It represents agent execution trajectories, state transitions,
+execution outcomes (including failures), drift signals, supervisory intervention events, and correlation with managed infrastructure state,
+while providing correlation IDs and extension points so external telemetry, logging, and audit frameworks can wrap or bind to ICON records.
 
 3. Agent Control and Runtime Intervention Mechanisms (Standards Track): Specifies interoperable supervisory control and intervention semantics
 for communicating operational constraints, suspending or resuming agent execution, terminating activities, requesting checkpoints or recovery,
